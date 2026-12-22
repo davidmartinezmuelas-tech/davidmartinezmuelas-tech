@@ -49,7 +49,7 @@ Desktop tool that validates EU VAT numbers against the official VIES service. Bu
 - Excel import with automatic VAT column detection, export of results
 - Concurrent validation with rate limiting, exponential backoff and tests
 
-`Python` `Tkinter` `SOAP` `openpyxl` `concurrent.futures`
+`Python` `Tkinter` `SOAP` `openpyxl` `threading`
 
 ---
 
