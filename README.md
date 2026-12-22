@@ -1,89 +1,78 @@
-# David Martinez Muelas
+# David Martínez Muelas
 
-Software developer building complete products — mobile apps, cloud backends, edge devices, and AI integrations.
+Junior software developer. Python/FastAPI, TypeScript/React, Flutter and AI API integrations.
 
-📧 [davidmartinezmuelas@gmail.com](mailto:davidmartinezmuelas@gmail.com) · 📍 Spain · 💼 Open to work
+📧 [davidmartinezmuelas@gmail.com](mailto:davidmartinezmuelas@gmail.com) · 📍 Murcia, Spain · 💼 Open to junior roles (on-site, hybrid or remote) · [LinkedIn](https://www.linkedin.com/in/david-martinez-muelas/)
 
 ---
 
 ## Featured Work
 
-### RITA — AI Elder Care Assistant · *Production*
+### [Crónica de Combate](https://github.com/davidmartinezmuelas-tech/cronica-combate): offline-first PWA, live at [cronicadecombate.com](https://cronicadecombate.com)
 
-End-to-end system for monitoring elderly people living alone. Built as primary developer and deployed for real users.
+Combat tracker for tabletop RPG sessions. Personal project.
 
-- **Raspberry Pi edge device** — voice assistant with wake word, Vosk speech recognition, fall and emergency detection via keyword + LLM semantic analysis, local event queue with offline retry
-- **FastAPI backend** — PostgreSQL, 11 background workers (alert escalation, heartbeat monitor, reminders, daily AI scoring), Claude API integration, GitHub Actions CI
-- **Flutter caregiver app** — real-time status dashboard, push notifications via Firebase FCM, alert management, multi-device support
-- **MQTT over TLS** — real-time bidirectional messaging between edge device and cloud
+- Rules engine and a catalog of 341 creatures, works offline, data stored on the device
+- 29 test files with Vitest, end-to-end tests with Playwright, CI/CD with GitHub Actions to production
 
-`Python` `FastAPI` `Flutter` `PostgreSQL` `MQTT` `Raspberry Pi` `Claude` `Groq` `Vosk` `Firebase FCM`
-
-*Code on company GitHub (private)*
+`React 18` `TypeScript` `Vite` `Zustand` `IndexedDB`
 
 ---
 
-### [GastroLink](https://github.com/davidmartinezmuelas-tech/GastroLink) — Android Food Ordering App
+### [WP AI Assistant](https://github.com/davidmartinezmuelas-tech/wp-ai-assistant): WordPress plugin with AI
 
-Android app with nutritional tracking, group orders, and AI meal recommendations. DAM final project.
+Summarizes posts using Groq or Claude. Personal learning project, built with Claude Code and reviewed by me. [Try it in WordPress Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/davidmartinezmuelas-tech/wp-ai-assistant/main/blueprint.json).
 
-- Kotlin + Jetpack Compose with MVVM and Clean Architecture (ui / domain / data / model)
-- Room 2.6 persistence, Ktor networking, DataStore preferences, real-time macronutrient tracking
-- AI assistant and meal recommendations via Groq Llama 3.3 70B through a Node.js proxy backend
-- Detekt static analysis and domain layer unit tests
+- REST endpoint with permission checks, block editor panel, injectable HTTP transport for testing without network
+- 37 PHPUnit tests, CI and releases with GitHub Actions, Docker environment
 
-`Kotlin` `Jetpack Compose` `Clean Architecture` `Room` `Ktor` `Node.js` `Groq`
+`PHP 8.3` `WordPress` `PHPUnit` `Docker`
 
 ---
 
-### [VAT-validator](https://github.com/davidmartinezmuelas-tech/VAT-validator) — EU VAT Bulk Validator
+### RITA: elder care monitoring system (internship at Slango, Mar to Jun 2026)
 
-Desktop tool for validating EU VAT numbers against the official VIES service. Built during internship.
+Built in a team during my internship. The code is private and belongs to the company.
 
-- Excel import with automatic VAT/NIF column detection
-- Concurrent validation with rate limiting, exponential backoff, and throttling tolerance
-- Tkinter interface with Validated/Pending tabs, activity log, and flexible export options
-- Modular architecture: separate layers for UI, SOAP client, scheduling, retry logic, and models
+- FastAPI backend: 9 REST routers, 14 PostgreSQL models, JWT authentication, 11 background workers
+- Vue 3 admin panel and a large part of the Flutter app
+- Voice assistant on Raspberry Pi with offline speech recognition
+
+`Python` `FastAPI` `PostgreSQL` `Vue 3` `Flutter` `Raspberry Pi`
+
+---
+
+### [VAT-validator](https://github.com/davidmartinezmuelas-tech/VAT-validator): EU VAT bulk validator
+
+Desktop tool that validates EU VAT numbers against the official VIES service. Built during my internship.
+
+- Excel import with automatic VAT column detection, export of results
+- Concurrent validation with rate limiting, exponential backoff and tests
 
 `Python` `Tkinter` `SOAP` `openpyxl` `concurrent.futures`
 
 ---
 
-### [broncola](https://github.com/davidmartinezmuelas-tech/broncola) — Flutter Party Game
+### [GastroLink](https://github.com/davidmartinezmuelas-tech/GastroLink): Android food ordering app (DAM final project)
 
-Cross-platform party game with dynamic card packs, persistent player roster, and photo avatars.
+- Kotlin and Jetpack Compose with MVVM and Clean Architecture, Room, Ktor, DataStore
+- Meal recommendations with Groq, domain layer unit tests
 
-- Card draw system with 3 content packs (49 tiles each) and dynamic question pools
-- Per-player photo avatar via camera or gallery, roster persists across sessions
-- SharedPreferences local storage, cross-platform Flutter codebase
-
-`Flutter` `Dart` `SharedPreferences` `image_picker`
+`Kotlin` `Jetpack Compose` `Room` `Ktor` `Groq`
 
 ---
 
-### [Vestigios](https://github.com/davidmartinezmuelas-tech/Vestigios) — Dark Fantasy RPG *(in development)*
+### Also
 
-Narrative RPG in Godot 4 with complete design foundation and implementation starting.
-
-- Two kingdoms at war over a hidden cosmic conspiracy; 5 playable characters, 8+ NPCs, 4 regions
-- Planned systems: tactical combat, skill-check dialogue, corruption zones, champion mechanics
-- Full GDD, Game Dev Bible, lore docs, and Godot 4 architecture defined before first line of code
-
-`Godot 4` `GDScript`
+- [broncola](https://github.com/davidmartinezmuelas-tech/broncola): Flutter party game
+- [Vestigios](https://github.com/davidmartinezmuelas-tech/Vestigios): narrative RPG in Godot 4, in development
 
 ---
 
 ## Tech Stack
 
-**Mobile** — Kotlin, Jetpack Compose, Flutter, Dart  
-**Backend** — Python, FastAPI, Node.js, PostgreSQL, Alembic  
-**AI / Voice** — Claude, Groq, Vosk STT, llama.cpp  
-**Infrastructure** — Raspberry Pi, MQTT, Docker, Firebase FCM, GitHub Actions  
-**Architecture** — Clean Architecture, MVVM, REST, background workers, event-driven systems
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=davidmartinezmuelas-tech&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidmartinezmuelas-tech&layout=compact&theme=github_dark&hide_border=true&count_private=true" height="150" />
-</p>
+**Web:** TypeScript, JavaScript, React, Vue 3, Tailwind CSS  
+**Backend:** Python, FastAPI, PostgreSQL, REST APIs  
+**Mobile:** Flutter, Dart, Kotlin, Jetpack Compose, React Native  
+**AI:** Claude and Groq APIs, Claude Code  
+**Tools:** Git, GitHub Actions, Docker, Firebase, pytest, Vitest, Playwright
